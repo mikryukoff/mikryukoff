@@ -1,89 +1,52 @@
-# Hi, I'm Denis Mikryukov 👋
+# Denis Mikryukov · Python Backend Developer
 
-**Python Backend Developer | API Development | Software Architecture**
+I build Python services that turn manual work into repeatable workflows. My projects include a document generator for engineers and a personal assistant you can use through an API, Telegram, or an MCP client.
 
-I'm a backend developer with 1.5+ years of experience building web services and automation systems with Python. I focus on designing reliable backend applications, developing APIs, and automating complex business processes.
+[**Telegram**](https://t.me/mikryukoff17) · [**Email**](mailto:den20011709@gmail.com) · Yekaterinburg, Russia · English B2
 
-I have experience across the entire software development lifecycle — from requirements gathering and architecture design to deployment and maintenance.
+## Selected projects
 
-- 🎓 Studying Applied Informatics at Ural Federal University.
-- ⚙️ Interested in backend architecture, application security, and performance optimization.
-- 🌍 English: B2.
-- 💼 I am currently working as a Python Backend Developer.
+### [DocPipeAI](https://github.com/mikryukoff/DocPipeAI-portfolio) · Engineering document automation
 
-## Tech Stack
+![Time per document: 1 hour to under 1 minute](https://img.shields.io/badge/Time_per_document-1_hour_to_under_1_min-238636?style=flat-square) ![Manual work reduced by 80–90%](https://img.shields.io/badge/Manual_work-80%E2%80%9390%25_less-238636?style=flat-square)
 
-**Backend & APIs**
+Engineers used to spend about an hour preparing each pipeline passport. I built a service that extracts specifications from PDF, Excel, and Word files, structures the data, and generates a Word document in under a minute.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-374151?style=flat-square)
-![WebSocket](https://img.shields.io/badge/WebSocket-374151?style=flat-square)
+- Worked directly with the engineers, designed the backend, and deployed the system on the customer’s servers.
+- Added role-based access, an audit log, and live progress updates over WebSocket for background jobs.
 
-**Databases & Messaging**
+The [public code](https://github.com/mikryukoff/DocPipeAI-portfolio/tree/main/backend/app) is a reduced snapshot with synthetic examples. Customer files and production templates are excluded under NDA.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-374151?style=flat-square)
+### [AI-Secretary](https://github.com/mikryukoff/AI-Secretary) · Personal project
 
-**Infrastructure & Testing**
+![234 tests passed](https://img.shields.io/badge/Tests_passed-234-238636?style=flat-square) ![64 integration tests](https://img.shields.io/badge/Integration_tests-64-238636?style=flat-square)
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+I wanted to manage tasks, notes, and plans from different tools without duplicating the business logic. A FastAPI service, a Telegram bot, and a local MCP server share the same application layer and asynchronous PostgreSQL repositories.
 
-**Automation & Integrations**
+- Built the MCP server and client, then verified the workflow end to end alongside the Telegram integration.
+- Tested database migrations against a separate PostgreSQL instance, including upgrades that preserve existing tasks.
 
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Aiogram](https://img.shields.io/badge/Aiogram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+[Browse the tests](https://github.com/mikryukoff/AI-Secretary/tree/main/backend/tests) · [See the second iteration’s test results](https://github.com/mikryukoff/AI-Secretary/blob/main/docs/iterations/02-telegram-mcp.md#результат-sec-021)
 
-## Featured Projects
+### More work
 
-### [DocPipeAI](https://github.com/mikryukoff/DocPipeAI-portfolio)
+| Project | What I built |
+| :--- | :--- |
+| [Internships Parser](https://github.com/mikryukoff/InternshipsParser) | An asynchronous pipeline that collected, cleaned, and deduplicated **10,000+ job listings**, with a [REST API](https://github.com/mikryukoff/InternshipsParser/blob/main/api/API_DOCS.md) and Telegram alerts. |
+| [AI English Tutor](https://github.com/mikryukoff/ai-language-tutor) | A FastAPI backend for **100+ concurrent users**, with JWT authentication and a language model from Hugging Face. |
+| [Common](https://github.com/mikryukoff/Common) | A reusable FastAPI starter with async SQLAlchemy, Alembic migrations, JWT cookies, and [coding agent instructions](https://github.com/mikryukoff/Common/blob/main/AGENTS.md). |
 
-Industrial document automation platform developed from scratch for an engineering company under NDA.
+## Tools I use
 
-![60–120× faster](https://img.shields.io/badge/Document_preparation-60%E2%80%93120%C3%97_faster-2EA44F?style=for-the-badge)
-![80–90% less manual work](https://img.shields.io/badge/Manual_effort-80%E2%80%9390%25_less-2EA44F?style=for-the-badge)
+| Area | Technologies |
+| :--- | :--- |
+| Backend | Python · FastAPI · asyncio · aiohttp · Pydantic · REST · WebSocket |
+| Data & messaging | PostgreSQL · MySQL · SQLAlchemy · Alembic · Redis · Celery · RabbitMQ |
+| Testing & delivery | pytest · pytest-asyncio · Ruff · Pyright · Docker Compose · GitLab CI · Nginx |
+| AI & automation | MCP · LangChain · LangGraph · RAG · Codex · aiogram · Selenium |
 
-- Accelerated pipeline documentation preparation by **60–120×**, reducing processing time from one hour to under one minute.
-- Reduced manual engineering effort by **80–90%** through automated data extraction from PDF, Excel, and Word documents.
-- Implemented a REST API with JWT authentication, role-based access control, and audit logging for a team of four engineers.
-- Led the full project lifecycle, including architecture design, customer communication, and on-premises deployment.
+I’m studying Applied Informatics at Ural Federal University and looking for a **Python backend role** on a product team. [Get in touch on Telegram →](https://t.me/mikryukoff17)
 
-**Stack:** Python, FastAPI, Docker.
-
-### [AI English Tutor](https://github.com/mikryukoff/ai-language-tutor)
-
-AI-powered English learning service with a Python backend.
-
-![100+ concurrent users](https://img.shields.io/badge/Concurrent_users-100%2B-2EA44F?style=for-the-badge)
-
-- Built a backend supporting **100+ concurrent users**.
-- Integrated an AI model from Hugging Face and implemented JWT authentication.
-- Configured containerization and database migrations.
-
-**Stack:** Python, FastAPI, SQLAlchemy, Hugging Face, Docker, Alembic.
-
-### [Internships Parser](https://github.com/mikryukoff/InternshipsParser)
-
-Job and internship aggregation platform with automated data collection and Telegram notifications.
-
-![10,000+ job listings](https://img.shields.io/badge/Job_listings-10%2C000%2B-2EA44F?style=for-the-badge)
-![5 career platforms](https://img.shields.io/badge/Career_platforms-5-2EA44F?style=for-the-badge)
-
-- Developed an ETL pipeline to collect, clean, and deduplicate **10,000+ job listings** from five career platforms.
-- Implemented a REST API and a Telegram bot for new internship notifications.
-- Configured database storage, migrations, and containerized deployment.
-
-**Stack:** Python, FastAPI, Selenium, MySQL, Aiogram, Docker, Alembic.
 
 ## Contact
 
