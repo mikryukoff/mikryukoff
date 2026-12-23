@@ -8,55 +8,104 @@
 </p>
 
 <p align="center">
-  I build <strong>Python APIs</strong>, automate document processing, and connect AI tools to everyday workflows.<br>
-  Based in Yekaterinburg · Applied Informatics at Ural Federal University · English B2
+  <strong>Python Backend Developer · AI Engineering · AI-assisted Development</strong>
 </p>
 
-## ⚡ Featured projects
+<p align="center">
+  Yekaterinburg, Russia · Applied Informatics at Ural Federal University · English B2
+</p>
 
-### [DocPipeAI](https://github.com/mikryukoff/DocPipeAI-portfolio) · Engineering document automation
+<p align="center">
+  <a href="https://stepik.org/users/64074845/profile">Stepik</a> ·
+  <a href="https://drive.google.com/drive/folders/1ush9e7sLuXSj3JXlT7JNaYp4qkUAQInM?usp=sharing">Portfolio &amp; project demos</a>
+</p>
 
-![Document preparation: 60–120× faster](https://img.shields.io/badge/Document_preparation-60%E2%80%93120%C3%97_faster-238636?style=for-the-badge&labelColor=263450) ![Manual work: 80–90% less](https://img.shields.io/badge/Manual_work-80%E2%80%9390%25_less-238636?style=for-the-badge&labelColor=263450)
+I build Python backend services, automate business processes, and integrate AI where it solves a concrete problem. I have been studying Python since 2023 and building projects since November 2024, including commercial work and university team projects.
 
-Engineers spent an hour preparing each pipeline passport. I built a service that reads PDF, Excel, and Word files and generates the finished document in **under a minute**.
+## Featured projects
 
-I worked directly with the engineers, built a role-based FastAPI backend with audit logging, and deployed it on the customer’s servers. WebSocket updates let engineers track background jobs as they run.
+### [DocPipeAI](https://github.com/mikryukoff/DocPipeAI-portfolio) — Engineering document automation
 
-[Explore the backend →](https://github.com/mikryukoff/DocPipeAI-portfolio/tree/main/backend/app) · Public snapshot with synthetic data under NDA
+**Commercial project · Independently developed and deployed**
 
-### [AI-Secretary](https://github.com/mikryukoff/AI-Secretary) · Personal assistant
+![Pipelines processed: 2,400+](https://img.shields.io/badge/Pipelines_processed-2%2C400%2B-238636?style=for-the-badge&labelColor=263450) ![Passport generation: 60–120× faster](https://img.shields.io/badge/Passport_generation-60%E2%80%93120%C3%97_faster-238636?style=for-the-badge&labelColor=263450)
 
-![Tests passed: 234](https://img.shields.io/badge/Tests_passed-234-238636?style=for-the-badge&labelColor=263450) ![Integration tests: 64](https://img.shields.io/badge/Integration_tests-64-238636?style=for-the-badge&labelColor=263450)
+- Automated PDF, Excel and Word processing and pipeline passport generation using OCR and document parsers.
+- Implemented layered architecture, background jobs, REST API, WebSocket progress, authentication and audit logging.
+- Deployed and supported the system for a team of four engineers; reduced passport generation time from about one hour to 30–60 seconds.
 
-I built three ways to manage the same tasks and notes — a **REST API**, a **Telegram bot**, and a **local MCP server**. They share one set of business rules and asynchronous PostgreSQL repositories.
+**Stack:** FastAPI, async SQLAlchemy, MySQL, Alembic, Docker, OCR, Ollama.
 
-I tested the MCP client and server together and verified that database migrations preserve existing tasks.
+[Public portfolio snapshot](https://github.com/mikryukoff/DocPipeAI-portfolio) — sanitized, non-production code and synthetic data; customer materials remain confidential.
 
-[Browse tests →](https://github.com/mikryukoff/AI-Secretary/tree/main/backend/tests) · [Iteration 2 test report →](https://github.com/mikryukoff/AI-Secretary/blob/main/docs/iterations/02-telegram-mcp.md#результат-sec-021)
+### [AI-Secretary](https://github.com/mikryukoff/AI-Secretary) — Personal AI assistant
 
-## 🧰 Tech stack
+**Personal project · In active development**
 
-| Area | Tools |
+- One application layer for REST API, Telegram and local MCP, with asynchronous PostgreSQL repositories.
+- Implemented controlled agent workflows with LangGraph, scope restrictions, human approval and evaluation scenarios.
+- The autonomous agent mode remains disabled pending model evaluation and approval.
+
+**Stack:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, aiogram, MCP, LangGraph.
+
+[Architecture](https://github.com/mikryukoff/AI-Secretary/blob/main/docs/architecture.md) · [Agent evaluation results](https://github.com/mikryukoff/AI-Secretary/blob/main/docs/iterations/03-agent-evals.md)
+
+### [EXPIM Analytics](https://github.com/mikryukoff/EXPIM-Analytics) — Marketplace financial analytics
+
+**Technical assessment · Working prototype**
+
+![Automated tests: 65 passed](https://img.shields.io/badge/Automated_tests-65_passed-238636?style=for-the-badge&labelColor=263450)
+
+- Implemented FIFO inventory accounting, financial reporting, transaction handling and protection against duplicate operations.
+- Verified calculations using demonstration data and automated tests.
+- Provided Docker deployment and launch scripts for Windows and Linux/macOS.
+
+**Stack:** Python, FastAPI, SQLite, Pydantic, pytest, Docker, uv.
+
+[Architecture & data model](https://github.com/mikryukoff/EXPIM-Analytics/blob/main/docs/architecture.md) · [Development & operations](https://github.com/mikryukoff/EXPIM-Analytics/blob/main/docs/development.md)
+
+## More projects
+
+| Project | Focus |
 | :--- | :--- |
-| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-C74440?style=flat-square&logo=sqlalchemy&logoColor=white) ![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?style=flat-square&logo=aiohttp&logoColor=white) |
-| **Data & queues** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-F56B13?style=flat-square&logo=rabbitmq&logoColor=white) |
-| **Testing & delivery** | ![Pytest](https://img.shields.io/badge/Pytest-0A91CC?style=flat-square&logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-6741CB?style=flat-square&logo=ruff&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1676D2?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-E45127?style=flat-square&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| **AI & automation** | ![MCP](https://img.shields.io/badge/MCP-7644D3?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-16746C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-345295?style=flat-square&logo=langgraph&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-229ED9?style=flat-square&logo=telegram&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-399646?style=flat-square&logo=selenium&logoColor=white) |
+| [Common](https://github.com/mikryukoff/Common) | Reusable FastAPI starter with three project profiles, module generators, migrations, tests, CI and coding-agent instructions. |
+| [QuizFactory](https://github.com/mikryukoff/CashFactories-quiz) | Technical assessment in progress: rule-based quiz generation, Wikimedia integration, background jobs, editorial API and optional LLM composition. |
+| [LENIVINS.AI](https://github.com/mikryukoff/LENIVINS-AI_test) | Technical assessment: analytics dashboard and Telegram bot with Google Sheets integration. [Live dashboard](https://mikryukoff.github.io/LENIVINS-AI_test/). |
+| Class-fund & Travel Planner | University team projects: backend architecture, implementation and technical coordination in teams of four and eight. [Project demos](https://drive.google.com/drive/folders/1fdptUrrhBUm2sI9FSaUnc7JsDiNiNy4l?usp=drive_link). |
+| [InternshipsParser](https://github.com/mikryukoff/InternshipsParser) | University project: vacancy collection, REST API, filtering and Telegram bot. |
+| [AI English Tutor](https://github.com/mikryukoff/ai-language-tutor) | University project: backend for AI-assisted language learning with Hugging Face models. |
 
-**Also working with** asyncio, Alembic, WebSockets, RAG, and Codex.
+## Technical stack
 
-## 🚀 More projects
-
-| Project | What I built |
+| Area | Technologies |
 | :--- | :--- |
-| [Internships Parser](https://github.com/mikryukoff/InternshipsParser) | An async pipeline that cleaned and deduplicated **10,000+ job listings**, with a [REST API](https://github.com/mikryukoff/InternshipsParser/blob/main/api/API_DOCS.md) and Telegram alerts. |
-| [AI English Tutor](https://github.com/mikryukoff/ai-language-tutor) | A FastAPI backend for **100+ concurrent users** with JWT authentication and a language model from Hugging Face. |
-| [Common](https://github.com/mikryukoff/Common) | A FastAPI starter with async SQLAlchemy, migrations, JWT cookies, and [coding agent instructions](https://github.com/mikryukoff/Common/blob/main/AGENTS.md). |
+| Backend | Python, FastAPI, REST API, Pydantic, asyncio, WebSocket, aiogram |
+| Data & persistence | PostgreSQL, MySQL, SQLite, SQLAlchemy, Alembic |
+| Background processing | Celery, Redis, RabbitMQ |
+| Testing & tooling | pytest, Ruff, mypy, Git, uv |
+| Delivery | Docker, Docker Compose, Linux, Nginx, CI/CD |
+| AI & integrations | LangChain, LangGraph, MCP, Ollama, Hugging Face; exploring RAG |
+
+## AI-assisted development
+
+I use **Codex** as a development assistant, not as a substitute for engineering decisions. My workflow includes:
+
+- Requirements, architecture and acceptance criteria before implementation.
+- Repository-specific instructions in [AGENTS.md](https://github.com/mikryukoff/Common/blob/main/AGENTS.md), reusable skills and structured implementation plans.
+- Automated tests, static analysis, code review and verification of generated changes.
+
+## Learning & career
+
+- Python since February 2023; project development since November 2024.
+- **4,607 solved tasks on Stepik** and 10 course certificates, including the Python OOP course completed with distinction.
+- Applied Informatics, Ural Federal University.
+
+Open to **Python backend roles** in engineering teams where I can contribute to real projects, take part in code review, and grow with experienced developers.
 
 ---
 
 <p align="center">
-  <strong>Open to Python backend roles on product teams.</strong><br>
-  <a href="https://t.me/mikryukoff17">Message me on Telegram</a> · <a href="mailto:den20011709@gmail.com">den20011709@gmail.com</a>
+  <a href="https://t.me/mikryukoff17">Telegram</a> ·
+  <a href="mailto:den20011709@gmail.com">Email</a> ·
+  <a href="https://stepik.org/users/64074845/profile">Stepik</a>
 </p>
-
